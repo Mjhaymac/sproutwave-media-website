@@ -1,0 +1,1 @@
+window.SPROUTWAVE_CONFIG={supabaseUrl:"",supabaseAnonKey:""};
